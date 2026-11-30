@@ -9206,5 +9206,32 @@ export const importedVideos = [
       "Do not reproduce factory operations without the equipment documentation and workplace controls required for the process."
     ],
     "editorialMode": "metadata-assisted"
+  },
+  {
+    "id": "hgOQS9moHM8",
+    "slug": "cucumber-to-gel-cream-complete-factory-process-a-to-z-factory-process-gu",
+    "category": "inventions",
+    "title": "Cucumber to Gel Cream — Complete Factory Process A to Z | Factory Process Guide",
+    "sourceTitle": "Cucumber to Gel Cream — Complete Factory Process A to Z #howitsmade",
+    "channel": "How Made",
+    "publishedAt": "2026-11-28T18:01:09Z",
+    "viewsLabel": "2,840,479 views at review",
+    "summary": "This guide accompanies \"Cucumber to Gel Cream — Complete Factory Process A to Z\" by How Made and helps viewers follow the production sequence. Look for the change from raw material to formed parts, the role of repeatable machinery, and the checks used before a finished product leaves the line.",
+    "takeaways": [
+      "Track the material or components entering the process shown in Cucumber to Gel Cream — Complete Factory Process A to Z.",
+      "Notice which steps shape, join, heat, coat, fill, or package the product.",
+      "Look for fixtures, sensors, gauges, or human checks that keep repeated work consistent.",
+      "Compare production speed with the points where quality control slows the line down."
+    ],
+    "timestamps": [],
+    "timestampsVerified": false,
+    "keyword": "factory manufacturing process",
+    "topicType": "Manufacturing",
+    "difficulty": "Industrial process",
+    "safetyNotes": [
+      "Industrial equipment relies on guards, lockout procedures, ventilation, and trained operators that may not be visible on camera.",
+      "Do not reproduce factory operations without the equipment documentation and workplace controls required for the process."
+    ],
+    "editorialMode": "metadata-assisted"
   }
 ];
