@@ -9233,5 +9233,59 @@ export const importedVideos = [
       "Do not reproduce factory operations without the equipment documentation and workplace controls required for the process."
     ],
     "editorialMode": "metadata-assisted"
+  },
+  {
+    "id": "mz2__TLo42Q",
+    "slug": "how-plastic-is-made-industrial-process-factory-process-guide",
+    "category": "inventions",
+    "title": "How plastic is made | industrial process | Factory Process Guide",
+    "sourceTitle": "How PLASTIC is MADE 🧪 | INDUSTRIAL PROCESS 🏭",
+    "channel": "Zona Fábricas BR",
+    "publishedAt": "2025-04-24T18:15:03Z",
+    "viewsLabel": "77,353 views at review",
+    "summary": "This guide accompanies \"How plastic is made | industrial process\" by Zona Fábricas BR and helps viewers follow the production sequence. Look for the change from raw material to formed parts, the role of repeatable machinery, and the checks used before a finished product leaves the line.",
+    "takeaways": [
+      "Track the material or components entering the process shown in How plastic is made | industrial process.",
+      "Notice which steps shape, join, heat, coat, fill, or package the product.",
+      "Look for fixtures, sensors, gauges, or human checks that keep repeated work consistent.",
+      "Compare production speed with the points where quality control slows the line down."
+    ],
+    "timestamps": [],
+    "timestampsVerified": false,
+    "keyword": "how products are made factory",
+    "topicType": "Manufacturing",
+    "difficulty": "Advanced",
+    "safetyNotes": [
+      "Industrial equipment relies on guards, lockout procedures, ventilation, and trained operators that may not be visible on camera.",
+      "Do not reproduce factory operations without the equipment documentation and workplace controls required for the process."
+    ],
+    "editorialMode": "metadata-assisted"
+  },
+  {
+    "id": "zzRBp_8YR8Q",
+    "slug": "how-pistachio-chocolate-is-made-in-factory-full-chocolate-manufacturing-",
+    "category": "inventions",
+    "title": "How Pistachio Chocolate Is Made in Factory Full Chocolate Manufacturing... | Factory Process Guide",
+    "sourceTitle": "How Pistachio Chocolate Is Made in Factory  Full Chocolate Manufacturing Process",
+    "channel": "IndustryWorld AI",
+    "publishedAt": "2026-11-26T00:47:10Z",
+    "viewsLabel": "50,440 views at review",
+    "summary": "This guide accompanies \"How Pistachio Chocolate Is Made in Factory Full Chocolate Manufacturing Process\" by IndustryWorld AI and helps viewers follow the production sequence. Look for the change from raw material to formed parts, the role of repeatable machinery, and the checks used before a finished product leaves the line.",
+    "takeaways": [
+      "Track the material or components entering the process shown in How Pistachio Chocolate Is Made in Factory Full Chocolate Manufacturing Process.",
+      "Notice which steps shape, join, heat, coat, fill, or package the product.",
+      "Look for fixtures, sensors, gauges, or human checks that keep repeated work consistent.",
+      "Compare production speed with the points where quality control slows the line down."
+    ],
+    "timestamps": [],
+    "timestampsVerified": false,
+    "keyword": "how products are made factory",
+    "topicType": "Manufacturing",
+    "difficulty": "Industrial process",
+    "safetyNotes": [
+      "Industrial equipment relies on guards, lockout procedures, ventilation, and trained operators that may not be visible on camera.",
+      "Do not reproduce factory operations without the equipment documentation and workplace controls required for the process."
+    ],
+    "editorialMode": "metadata-assisted"
   }
 ];

@@ -1,12 +1,18 @@
 {
-  "added": 1,
-  "totalReviewed": 342,
+  "added": 2,
+  "totalReviewed": 344,
   "addedVideos": [
     {
-      "videoId": "hgOQS9moHM8",
-      "title": "Cucumber to Gel Cream — Complete Factory Process A to Z #howitsmade",
+      "videoId": "mz2__TLo42Q",
+      "title": "How PLASTIC is MADE 🧪 | INDUSTRIAL PROCESS 🏭",
       "category": "inventions",
-      "viewCount": 2840479
+      "viewCount": 77353
+    },
+    {
+      "videoId": "zzRBp_8YR8Q",
+      "title": "How Pistachio Chocolate Is Made in Factory  Full Chocolate Manufacturing Process",
+      "category": "inventions",
+      "viewCount": 50440
     }
   ]
 }
