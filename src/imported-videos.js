@@ -9341,5 +9341,32 @@ export const importedVideos = [
       "Verify designs against reliable technical guidance before building or operating a similar device."
     ],
     "editorialMode": "metadata-assisted"
+  },
+  {
+    "id": "dF0_CdzCV80",
+    "slug": "3-inside-a-lays-factory-how-potato-chips-are-made-step-by-step-factory-p",
+    "category": "inventions",
+    "title": "3. Inside a Lays Factory — How Potato Chips Are Made Step by Step | Factory Process Guide",
+    "sourceTitle": "3. Inside a Lays Factory — How Potato Chips Are Made Step by Step #factoryprocess #howitsmade",
+    "channel": "How Made",
+    "publishedAt": "2026-11-19T13:02:46Z",
+    "viewsLabel": "1,761,458 views at review",
+    "summary": "This guide accompanies \"3. Inside a Lays Factory — How Potato Chips Are Made Step by Step\" by How Made and helps viewers follow the production sequence. Look for the change from raw material to formed parts, the role of repeatable machinery, and the checks used before a finished product leaves the line.",
+    "takeaways": [
+      "Track the material or components entering the process shown in 3. Inside a Lays Factory — How Potato Chips Are Made Step by Step.",
+      "Notice which steps shape, join, heat, coat, fill, or package the product.",
+      "Look for fixtures, sensors, gauges, or human checks that keep repeated work consistent.",
+      "Compare production speed with the points where quality control slows the line down."
+    ],
+    "timestamps": [],
+    "timestampsVerified": false,
+    "keyword": "how products are made factory",
+    "topicType": "Manufacturing",
+    "difficulty": "Industrial process",
+    "safetyNotes": [
+      "Industrial equipment relies on guards, lockout procedures, ventilation, and trained operators that may not be visible on camera.",
+      "Do not reproduce factory operations without the equipment documentation and workplace controls required for the process."
+    ],
+    "editorialMode": "metadata-assisted"
   }
 ];
