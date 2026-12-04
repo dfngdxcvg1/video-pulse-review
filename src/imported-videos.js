@@ -9395,5 +9395,59 @@ export const importedVideos = [
       "Do not reproduce factory operations without the equipment documentation and workplace controls required for the process."
     ],
     "editorialMode": "metadata-assisted"
+  },
+  {
+    "id": "Bv2HbeGj35U",
+    "slug": "how-avocado-oil-is-made-full-factory-process-factory-process-guide",
+    "category": "inventions",
+    "title": "How Avocado Oil Is Made (Full Factory Process) | Factory Process Guide",
+    "sourceTitle": "How Avocado Oil Is Made 🥑 (Full Factory Process)",
+    "channel": "RAW Industry ",
+    "publishedAt": "2025-11-29T16:36:47Z",
+    "viewsLabel": "4,460,660 views at review",
+    "summary": "This guide accompanies \"How Avocado Oil Is Made (Full Factory Process)\" by RAW Industry and helps viewers follow the production sequence. Look for the change from raw material to formed parts, the role of repeatable machinery, and the checks used before a finished product leaves the line.",
+    "takeaways": [
+      "Track the material or components entering the process shown in How Avocado Oil Is Made (Full Factory Process).",
+      "Notice which steps shape, join, heat, coat, fill, or package the product.",
+      "Look for fixtures, sensors, gauges, or human checks that keep repeated work consistent.",
+      "Compare production speed with the points where quality control slows the line down."
+    ],
+    "timestamps": [],
+    "timestampsVerified": false,
+    "keyword": "how products are made factory",
+    "topicType": "Manufacturing",
+    "difficulty": "Industrial process",
+    "safetyNotes": [
+      "Industrial equipment relies on guards, lockout procedures, ventilation, and trained operators that may not be visible on camera.",
+      "Do not reproduce factory operations without the equipment documentation and workplace controls required for the process."
+    ],
+    "editorialMode": "metadata-assisted"
+  },
+  {
+    "id": "qhYrUyziP1g",
+    "slug": "volkswagen-id-aura-t6-complete-factory-manufacturing-process-factory-pro",
+    "category": "inventions",
+    "title": "Volkswagen ID. Aura T6 Complete Factory Manufacturing Process | Factory Process Guide",
+    "sourceTitle": "Volkswagen ID. Aura T6 Complete Factory Manufacturing Process",
+    "channel": "Oryzon tek",
+    "publishedAt": "2026-12-03T03:00:08Z",
+    "viewsLabel": "95,254 views at review",
+    "summary": "This guide accompanies \"Volkswagen ID. Aura T6 Complete Factory Manufacturing Process\" by Oryzon tek and helps viewers follow the production sequence. Look for the change from raw material to formed parts, the role of repeatable machinery, and the checks used before a finished product leaves the line.",
+    "takeaways": [
+      "Track the material or components entering the process shown in Volkswagen ID. Aura T6 Complete Factory Manufacturing Process.",
+      "Notice which steps shape, join, heat, coat, fill, or package the product.",
+      "Look for fixtures, sensors, gauges, or human checks that keep repeated work consistent.",
+      "Compare production speed with the points where quality control slows the line down."
+    ],
+    "timestamps": [],
+    "timestampsVerified": false,
+    "keyword": "factory manufacturing process",
+    "topicType": "Manufacturing",
+    "difficulty": "Industrial process",
+    "safetyNotes": [
+      "Industrial equipment relies on guards, lockout procedures, ventilation, and trained operators that may not be visible on camera.",
+      "Do not reproduce factory operations without the equipment documentation and workplace controls required for the process."
+    ],
+    "editorialMode": "metadata-assisted"
   }
 ];
