@@ -1,12 +1,18 @@
 {
-  "added": 1,
-  "totalReviewed": 354,
+  "added": 2,
+  "totalReviewed": 356,
   "addedVideos": [
     {
-      "videoId": "9LD1iQOUZt8",
-      "title": "1860s Kitchen Gadget? Starrett Food Chopper [Restoration]",
+      "videoId": "sXTJsKPBDA0",
+      "title": "12 Tools Every Mechanic and DIYer Should Own",
       "category": "restoration",
-      "viewCount": 398798
+      "viewCount": 621785
+    },
+    {
+      "videoId": "XBZ2LIdE-NQ",
+      "title": "Stranded on the Highway! Rebuilding a Broken Trailer Axle (Full Process)",
+      "category": "restoration",
+      "viewCount": 52762
     }
   ]
 }

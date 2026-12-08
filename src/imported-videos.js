@@ -9557,5 +9557,59 @@ export const importedVideos = [
       "Treat the video as a demonstration, not a complete safety procedure; use appropriate training and protective equipment."
     ],
     "editorialMode": "metadata-assisted"
+  },
+  {
+    "id": "sXTJsKPBDA0",
+    "slug": "12-tools-every-mechanic-and-diyer-should-own-restoration-process-guide",
+    "category": "restoration",
+    "title": "12 Tools Every Mechanic and DIYer Should Own | Restoration Process Guide",
+    "sourceTitle": "12 Tools Every Mechanic and DIYer Should Own",
+    "channel": "HumbleMechanic",
+    "publishedAt": "2025-12-25T15:01:47Z",
+    "viewsLabel": "621,785 views at review",
+    "summary": "This viewing guide accompanies \"12 Tools Every Mechanic and DIYer Should Own\" by HumbleMechanic. It focuses on how to assess the starting condition, follow the repair choices, and separate a cosmetic finish from a result that restores useful function.",
+    "takeaways": [
+      "Identify the damage, wear, corrosion, or missing parts visible at the start of 12 Tools Every Mechanic and DIYer Should Own.",
+      "Watch how components are documented, separated, cleaned, and evaluated before replacement or refinishing.",
+      "Compare surface preparation and mechanical repair; a polished finish does not always prove the object works.",
+      "Use the final test, fit, movement, or operating check to judge the result."
+    ],
+    "timestamps": [],
+    "timestampsVerified": false,
+    "keyword": "workshop equipment repair",
+    "topicType": "Restoration",
+    "difficulty": "Intermediate",
+    "safetyNotes": [
+      "Restoration videos can involve solvents, rust removal, electricity, sharp edges, heat, and pressurized parts.",
+      "Treat the video as a demonstration, not a complete safety procedure; use appropriate training and protective equipment."
+    ],
+    "editorialMode": "metadata-assisted"
+  },
+  {
+    "id": "XBZ2LIdE-NQ",
+    "slug": "stranded-on-the-highway-rebuilding-a-broken-trailer-axle-full-process-re",
+    "category": "restoration",
+    "title": "Stranded on the Highway! Rebuilding a Broken Trailer Axle (Full Process) | Restoration Process Guide",
+    "sourceTitle": "Stranded on the Highway! Rebuilding a Broken Trailer Axle (Full Process)",
+    "channel": "Low Budget Skills",
+    "publishedAt": "2026-12-06T12:15:30Z",
+    "viewsLabel": "52,762 views at review",
+    "summary": "This viewing guide accompanies \"Stranded on the Highway! Rebuilding a Broken Trailer Axle (Full Process)\" by Low Budget Skills. It focuses on how to assess the starting condition, follow the repair choices, and separate a cosmetic finish from a result that restores useful function.",
+    "takeaways": [
+      "Identify the damage, wear, corrosion, or missing parts visible at the start of Stranded on the Highway! Rebuilding a Broken Trailer Axle (Full Process).",
+      "Watch how components are documented, separated, cleaned, and evaluated before replacement or refinishing.",
+      "Compare surface preparation and mechanical repair; a polished finish does not always prove the object works.",
+      "Use the final test, fit, movement, or operating check to judge the result."
+    ],
+    "timestamps": [],
+    "timestampsVerified": false,
+    "keyword": "workshop equipment repair",
+    "topicType": "Restoration",
+    "difficulty": "Intermediate",
+    "safetyNotes": [
+      "Restoration videos can involve solvents, rust removal, electricity, sharp edges, heat, and pressurized parts.",
+      "Treat the video as a demonstration, not a complete safety procedure; use appropriate training and protective equipment."
+    ],
+    "editorialMode": "metadata-assisted"
   }
 ];
