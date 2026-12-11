@@ -9638,5 +9638,59 @@ export const importedVideos = [
       "Do not reproduce factory operations without the equipment documentation and workplace controls required for the process."
     ],
     "editorialMode": "metadata-assisted"
+  },
+  {
+    "id": "73JA2BVxyVY",
+    "slug": "how-indomie-instant-noodles-are-made-inside-the-massive-factory-factory-",
+    "category": "inventions",
+    "title": "How Indomie Instant Noodles Are Made – Inside the Massive Factory! | Factory Process Guide",
+    "sourceTitle": "How Indomie Instant Noodles Are Made – Inside the Massive Factory!",
+    "channel": "Process Print",
+    "publishedAt": "2026-11-02T15:00:35Z",
+    "viewsLabel": "448,308 views at review",
+    "summary": "This guide accompanies \"How Indomie Instant Noodles Are Made – Inside the Massive Factory!\" by Process Print and helps viewers follow the production sequence. Look for the change from raw material to formed parts, the role of repeatable machinery, and the checks used before a finished product leaves the line.",
+    "takeaways": [
+      "Track the material or components entering the process shown in How Indomie Instant Noodles Are Made – Inside the Massive Factory!.",
+      "Notice which steps shape, join, heat, coat, fill, or package the product.",
+      "Look for fixtures, sensors, gauges, or human checks that keep repeated work consistent.",
+      "Compare production speed with the points where quality control slows the line down."
+    ],
+    "timestamps": [],
+    "timestampsVerified": false,
+    "keyword": "how products are made factory",
+    "topicType": "Manufacturing",
+    "difficulty": "Industrial process",
+    "safetyNotes": [
+      "Industrial equipment relies on guards, lockout procedures, ventilation, and trained operators that may not be visible on camera.",
+      "Do not reproduce factory operations without the equipment documentation and workplace controls required for the process."
+    ],
+    "editorialMode": "metadata-assisted"
+  },
+  {
+    "id": "KDIsXPGoxuQ",
+    "slug": "amazing-shoe-manufacturing-process-in-a-modern-factory-from-raw-factory-",
+    "category": "inventions",
+    "title": "Amazing shoe manufacturing process in a modern factory! From raw... | Factory Process Guide",
+    "sourceTitle": "Amazing shoe manufacturing process in a modern factory! From raw materials to stylish footwear! 👞🔥",
+    "channel": "Discover Bangla",
+    "publishedAt": "2026-12-11T01:47:43Z",
+    "viewsLabel": "71,465 views at review",
+    "summary": "This guide accompanies \"Amazing shoe manufacturing process in a modern factory! From raw materials to stylish footwear!\" by Discover Bangla and helps viewers follow the production sequence. Look for the change from raw material to formed parts, the role of repeatable machinery, and the checks used before a finished product leaves the line.",
+    "takeaways": [
+      "Track the material or components entering the process shown in Amazing shoe manufacturing process in a modern factory! From raw materials to stylish footwear!.",
+      "Notice which steps shape, join, heat, coat, fill, or package the product.",
+      "Look for fixtures, sensors, gauges, or human checks that keep repeated work consistent.",
+      "Compare production speed with the points where quality control slows the line down."
+    ],
+    "timestamps": [],
+    "timestampsVerified": false,
+    "keyword": "factory manufacturing process",
+    "topicType": "Manufacturing",
+    "difficulty": "Industrial process",
+    "safetyNotes": [
+      "Industrial equipment relies on guards, lockout procedures, ventilation, and trained operators that may not be visible on camera.",
+      "Do not reproduce factory operations without the equipment documentation and workplace controls required for the process."
+    ],
+    "editorialMode": "metadata-assisted"
   }
 ];

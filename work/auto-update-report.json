@@ -1,12 +1,18 @@
 {
-  "added": 1,
-  "totalReviewed": 357,
+  "added": 2,
+  "totalReviewed": 359,
   "addedVideos": [
     {
-      "videoId": "jCudYf2n0VI",
-      "title": "Massive Machines | How It's Made | Science Channel",
+      "videoId": "73JA2BVxyVY",
+      "title": "How Indomie Instant Noodles Are Made – Inside the Massive Factory!",
       "category": "inventions",
-      "viewCount": 325296
+      "viewCount": 448308
+    },
+    {
+      "videoId": "KDIsXPGoxuQ",
+      "title": "Amazing shoe manufacturing process in a modern factory! From raw materials to stylish footwear! 👞🔥",
+      "category": "inventions",
+      "viewCount": 71465
     }
   ]
 }
