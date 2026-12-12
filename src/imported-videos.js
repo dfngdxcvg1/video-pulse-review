@@ -9692,5 +9692,59 @@ export const importedVideos = [
       "Do not reproduce factory operations without the equipment documentation and workplace controls required for the process."
     ],
     "editorialMode": "metadata-assisted"
+  },
+  {
+    "id": "sXGtNZui8lA",
+    "slug": "stop-over-engineering-your-workbench-build-this-instead-engineering-brea",
+    "category": "inventions",
+    "title": "Stop Over-Engineering Your Workbench. Build This Instead. | Engineering Breakdown",
+    "sourceTitle": "Stop Over-Engineering Your Workbench. Build This Instead.",
+    "channel": "Sturdy Bones Woodworking",
+    "publishedAt": "2026-06-01T20:05:19Z",
+    "viewsLabel": "707,821 views at review",
+    "summary": "This viewing guide accompanies \"Stop Over-Engineering Your Workbench. Build This Instead.\" by Sturdy Bones Woodworking. It frames the video around the problem being solved, the mechanism or build choice involved, and the evidence that shows whether the idea works outside the initial demonstration.",
+    "takeaways": [
+      "Define the practical problem or constraint behind Stop Over-Engineering Your Workbench. Build This Instead. before judging the finished build.",
+      "Identify the mechanism, material choice, or geometry that does most of the work.",
+      "Watch for iteration: failed attempts and design changes often explain more than the final reveal.",
+      "Judge the result by testing, repeatability, and tradeoffs rather than appearance alone."
+    ],
+    "timestamps": [],
+    "timestampsVerified": false,
+    "keyword": "practical engineering build",
+    "topicType": "Engineering",
+    "difficulty": "Advanced",
+    "safetyNotes": [
+      "Engineering demonstrations may omit calculations, load limits, guarding, electrical protection, or long-term testing.",
+      "Verify designs against reliable technical guidance before building or operating a similar device."
+    ],
+    "editorialMode": "metadata-assisted"
+  },
+  {
+    "id": "UWJgUQv1pyE",
+    "slug": "you-need-to-3d-print-these-for-november-2026-engineering-breakdown",
+    "category": "inventions",
+    "title": "You NEED to 3D Print These for November 2026 | Engineering Breakdown",
+    "sourceTitle": "You NEED to 3D Print These for November 2026",
+    "channel": "engineericly",
+    "publishedAt": "2026-11-24T15:41:09Z",
+    "viewsLabel": "439,287 views at review",
+    "summary": "This viewing guide accompanies \"You NEED to 3D Print These for November 2026\" by engineericly. It frames the video around the problem being solved, the mechanism or build choice involved, and the evidence that shows whether the idea works outside the initial demonstration.",
+    "takeaways": [
+      "Define the practical problem or constraint behind You NEED to 3D Print These for November 2026 before judging the finished build.",
+      "Identify the mechanism, material choice, or geometry that does most of the work.",
+      "Watch for iteration: failed attempts and design changes often explain more than the final reveal.",
+      "Judge the result by testing, repeatability, and tradeoffs rather than appearance alone."
+    ],
+    "timestamps": [],
+    "timestampsVerified": false,
+    "keyword": "practical engineering build",
+    "topicType": "Engineering",
+    "difficulty": "Advanced",
+    "safetyNotes": [
+      "Engineering demonstrations may omit calculations, load limits, guarding, electrical protection, or long-term testing.",
+      "Verify designs against reliable technical guidance before building or operating a similar device."
+    ],
+    "editorialMode": "metadata-assisted"
   }
 ];
