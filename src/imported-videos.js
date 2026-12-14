@@ -9800,5 +9800,32 @@ export const importedVideos = [
       "Do not reproduce factory operations without the equipment documentation and workplace controls required for the process."
     ],
     "editorialMode": "metadata-assisted"
+  },
+  {
+    "id": "tdh81NZV73E",
+    "slug": "the-machine-that-still-had-every-tool-restoration-restoration-process-gu",
+    "category": "restoration",
+    "title": "The Machine That Still Had Every Tool [Restoration] | Restoration Process Guide",
+    "sourceTitle": "The Machine That Still Had Every Tool [Restoration]",
+    "channel": "Rusty Shades Restoration",
+    "publishedAt": "2026-12-13T18:09:59Z",
+    "viewsLabel": "51,725 views at review",
+    "summary": "This viewing guide accompanies \"The Machine That Still Had Every Tool [Restoration]\" by Rusty Shades Restoration. It focuses on how to assess the starting condition, follow the repair choices, and separate a cosmetic finish from a result that restores useful function.",
+    "takeaways": [
+      "Identify the damage, wear, corrosion, or missing parts visible at the start of The Machine That Still Had Every Tool [Restoration].",
+      "Watch how components are documented, separated, cleaned, and evaluated before replacement or refinishing.",
+      "Compare surface preparation and mechanical repair; a polished finish does not always prove the object works.",
+      "Use the final test, fit, movement, or operating check to judge the result."
+    ],
+    "timestamps": [],
+    "timestampsVerified": false,
+    "keyword": "antique tool restoration",
+    "topicType": "Restoration",
+    "difficulty": "Intermediate",
+    "safetyNotes": [
+      "Restoration videos can involve solvents, rust removal, electricity, sharp edges, heat, and pressurized parts.",
+      "Treat the video as a demonstration, not a complete safety procedure; use appropriate training and protective equipment."
+    ],
+    "editorialMode": "metadata-assisted"
   }
 ];
