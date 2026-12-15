@@ -10726,5 +10726,67 @@
       "Treat the video as a demonstration, not a complete safety procedure; use appropriate training and protective equipment."
     ],
     "editorialMode": "metadata-assisted"
+  },
+  {
+    "reviewStatus": "approved",
+    "category": "inventions",
+    "query": "factory manufacturing process",
+    "videoId": "6J8C1d6SS1c",
+    "sourceTitle": "How Massive Industrial Gears Are Made | Giant Gear Factory Process &Giant Gear Manufacturing Process",
+    "channel": "Amazing Mechanics",
+    "publishedAt": "2026-11-28T10:58:46Z",
+    "viewCount": 107777,
+    "likeCount": 242,
+    "duration": "PT29M50S",
+    "keyword": "factory manufacturing process",
+    "proposedTitle": "How Massive Industrial Gears Are Made | Giant Gear Factory Process... | Factory Process Guide",
+    "summary": "This guide accompanies \"How Massive Industrial Gears Are Made | Giant Gear Factory Process &Giant Gear Manufacturing Process\" by Amazing Mechanics and helps viewers follow the production sequence. Look for the change from raw material to formed parts, the role of repeatable machinery, and the checks used before a finished product leaves the line.",
+    "takeaways": [
+      "Track the material or components entering the process shown in How Massive Industrial Gears Are Made | Giant Gear Factory Process &Giant Gear Manufacturing Process.",
+      "Notice which steps shape, join, heat, coat, fill, or package the product.",
+      "Look for fixtures, sensors, gauges, or human checks that keep repeated work consistent.",
+      "Compare production speed with the points where quality control slows the line down."
+    ],
+    "timestamps": [],
+    "durationSeconds": 1790,
+    "timestampsVerified": false,
+    "topicType": "Manufacturing",
+    "difficulty": "Advanced",
+    "safetyNotes": [
+      "Industrial equipment relies on guards, lockout procedures, ventilation, and trained operators that may not be visible on camera.",
+      "Do not reproduce factory operations without the equipment documentation and workplace controls required for the process."
+    ],
+    "editorialMode": "metadata-assisted"
+  },
+  {
+    "reviewStatus": "approved",
+    "category": "inventions",
+    "query": "factory manufacturing process",
+    "videoId": "IgGKDxQuKyk",
+    "sourceTitle": "How Shop Rolling Shutters Are Made | Amazing Factory Manufacturing Process",
+    "channel": "Amazing Mechanics",
+    "publishedAt": "2026-11-21T10:59:58Z",
+    "viewCount": 55123,
+    "likeCount": 146,
+    "duration": "PT28M14S",
+    "keyword": "factory manufacturing process",
+    "proposedTitle": "How Shop Rolling Shutters Are Made | Amazing Factory Manufacturing... | Factory Process Guide",
+    "summary": "This guide accompanies \"How Shop Rolling Shutters Are Made | Amazing Factory Manufacturing Process\" by Amazing Mechanics and helps viewers follow the production sequence. Look for the change from raw material to formed parts, the role of repeatable machinery, and the checks used before a finished product leaves the line.",
+    "takeaways": [
+      "Track the material or components entering the process shown in How Shop Rolling Shutters Are Made | Amazing Factory Manufacturing Process.",
+      "Notice which steps shape, join, heat, coat, fill, or package the product.",
+      "Look for fixtures, sensors, gauges, or human checks that keep repeated work consistent.",
+      "Compare production speed with the points where quality control slows the line down."
+    ],
+    "timestamps": [],
+    "durationSeconds": 1694,
+    "timestampsVerified": false,
+    "topicType": "Manufacturing",
+    "difficulty": "Industrial process",
+    "safetyNotes": [
+      "Industrial equipment relies on guards, lockout procedures, ventilation, and trained operators that may not be visible on camera.",
+      "Do not reproduce factory operations without the equipment documentation and workplace controls required for the process."
+    ],
+    "editorialMode": "metadata-assisted"
   }
 ]

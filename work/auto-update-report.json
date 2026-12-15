@@ -1,12 +1,18 @@
 {
-  "added": 1,
-  "totalReviewed": 364,
+  "added": 2,
+  "totalReviewed": 366,
   "addedVideos": [
     {
-      "videoId": "tdh81NZV73E",
-      "title": "The Machine That Still Had Every Tool [Restoration]",
-      "category": "restoration",
-      "viewCount": 51725
+      "videoId": "6J8C1d6SS1c",
+      "title": "How Massive Industrial Gears Are Made | Giant Gear Factory Process &Giant Gear Manufacturing Process",
+      "category": "inventions",
+      "viewCount": 107777
+    },
+    {
+      "videoId": "IgGKDxQuKyk",
+      "title": "How Shop Rolling Shutters Are Made | Amazing Factory Manufacturing Process",
+      "category": "inventions",
+      "viewCount": 55123
     }
   ]
 }
