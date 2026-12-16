@@ -1,12 +1,18 @@
 {
-  "added": 1,
-  "totalReviewed": 367,
+  "added": 2,
+  "totalReviewed": 369,
   "addedVideos": [
     {
-      "videoId": "MAdjn8c7k20",
-      "title": "Audi Q5 Manufacturing Process in Factory #automobile #cars #cargurus #automotivetools",
-      "category": "inventions",
-      "viewCount": 128048
+      "videoId": "IhBvnIenAXg",
+      "title": "Restoring A Rusty Hatchet!!  #restoration #restore #hatchet",
+      "category": "restoration",
+      "viewCount": 6910345
+    },
+    {
+      "videoId": "DRYcBN_9V2E",
+      "title": "Restoration of a Strange Antique Multitool",
+      "category": "restoration",
+      "viewCount": 51940
     }
   ]
 }

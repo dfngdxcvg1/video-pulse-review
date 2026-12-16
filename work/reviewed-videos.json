@@ -10819,5 +10819,67 @@
       "Do not reproduce factory operations without the equipment documentation and workplace controls required for the process."
     ],
     "editorialMode": "metadata-assisted"
+  },
+  {
+    "reviewStatus": "approved",
+    "category": "restoration",
+    "query": "antique tool restoration",
+    "videoId": "IhBvnIenAXg",
+    "sourceTitle": "Restoring A Rusty Hatchet!!  #restoration #restore #hatchet",
+    "channel": "Working Hand Forge",
+    "publishedAt": "2026-12-05T14:24:35Z",
+    "viewCount": 6910345,
+    "likeCount": 368964,
+    "duration": "PT2M13S",
+    "keyword": "antique tool restoration",
+    "proposedTitle": "Restoring A Rusty Hatchet!! | Restoration Process Guide",
+    "summary": "This viewing guide accompanies \"Restoring A Rusty Hatchet!!\" by Working Hand Forge. It focuses on how to assess the starting condition, follow the repair choices, and separate a cosmetic finish from a result that restores useful function.",
+    "takeaways": [
+      "Identify the damage, wear, corrosion, or missing parts visible at the start of Restoring A Rusty Hatchet!!.",
+      "Watch how components are documented, separated, cleaned, and evaluated before replacement or refinishing.",
+      "Compare surface preparation and mechanical repair; a polished finish does not always prove the object works.",
+      "Use the final test, fit, movement, or operating check to judge the result."
+    ],
+    "timestamps": [],
+    "durationSeconds": 133,
+    "timestampsVerified": false,
+    "topicType": "Restoration",
+    "difficulty": "Intermediate",
+    "safetyNotes": [
+      "Restoration videos can involve solvents, rust removal, electricity, sharp edges, heat, and pressurized parts.",
+      "Treat the video as a demonstration, not a complete safety procedure; use appropriate training and protective equipment."
+    ],
+    "editorialMode": "metadata-assisted"
+  },
+  {
+    "reviewStatus": "approved",
+    "category": "restoration",
+    "query": "antique tool restoration",
+    "videoId": "DRYcBN_9V2E",
+    "sourceTitle": "Restoration of a Strange Antique Multitool",
+    "channel": "ReXtorer",
+    "publishedAt": "2026-12-13T16:00:05Z",
+    "viewCount": 51940,
+    "likeCount": 670,
+    "duration": "PT17M40S",
+    "keyword": "antique tool restoration",
+    "proposedTitle": "Restoration of a Strange Antique Multitool | Restoration Process Guide",
+    "summary": "This viewing guide accompanies \"Restoration of a Strange Antique Multitool\" by ReXtorer. It focuses on how to assess the starting condition, follow the repair choices, and separate a cosmetic finish from a result that restores useful function.",
+    "takeaways": [
+      "Identify the damage, wear, corrosion, or missing parts visible at the start of Restoration of a Strange Antique Multitool.",
+      "Watch how components are documented, separated, cleaned, and evaluated before replacement or refinishing.",
+      "Compare surface preparation and mechanical repair; a polished finish does not always prove the object works.",
+      "Use the final test, fit, movement, or operating check to judge the result."
+    ],
+    "timestamps": [],
+    "durationSeconds": 1060,
+    "timestampsVerified": false,
+    "topicType": "Restoration",
+    "difficulty": "Intermediate",
+    "safetyNotes": [
+      "Restoration videos can involve solvents, rust removal, electricity, sharp edges, heat, and pressurized parts.",
+      "Treat the video as a demonstration, not a complete safety procedure; use appropriate training and protective equipment."
+    ],
+    "editorialMode": "metadata-assisted"
   }
 ]
