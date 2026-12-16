@@ -9881,5 +9881,32 @@ export const importedVideos = [
       "Do not reproduce factory operations without the equipment documentation and workplace controls required for the process."
     ],
     "editorialMode": "metadata-assisted"
+  },
+  {
+    "id": "MAdjn8c7k20",
+    "slug": "audi-q5-manufacturing-process-in-factory-factory-process-guide",
+    "category": "inventions",
+    "title": "Audi Q5 Manufacturing Process in Factory | Factory Process Guide",
+    "sourceTitle": "Audi Q5 Manufacturing Process in Factory #automobile #cars #cargurus #automotivetools",
+    "channel": "Oryzon tek",
+    "publishedAt": "2026-12-15T18:51:46Z",
+    "viewsLabel": "128,048 views at review",
+    "summary": "This guide accompanies \"Audi Q5 Manufacturing Process in Factory\" by Oryzon tek and helps viewers follow the production sequence. Look for the change from raw material to formed parts, the role of repeatable machinery, and the checks used before a finished product leaves the line.",
+    "takeaways": [
+      "Track the material or components entering the process shown in Audi Q5 Manufacturing Process in Factory.",
+      "Notice which steps shape, join, heat, coat, fill, or package the product.",
+      "Look for fixtures, sensors, gauges, or human checks that keep repeated work consistent.",
+      "Compare production speed with the points where quality control slows the line down."
+    ],
+    "timestamps": [],
+    "timestampsVerified": false,
+    "keyword": "factory manufacturing process",
+    "topicType": "Manufacturing",
+    "difficulty": "Industrial process",
+    "safetyNotes": [
+      "Industrial equipment relies on guards, lockout procedures, ventilation, and trained operators that may not be visible on camera.",
+      "Do not reproduce factory operations without the equipment documentation and workplace controls required for the process."
+    ],
+    "editorialMode": "metadata-assisted"
   }
 ];
