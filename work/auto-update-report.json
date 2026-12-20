@@ -1,12 +1,18 @@
 {
-  "added": 1,
-  "totalReviewed": 373,
+  "added": 2,
+  "totalReviewed": 375,
   "addedVideos": [
     {
-      "videoId": "YDkbVvXDpoI",
-      "title": "Caterpillar Final Drive Rebuild | Broken Sprocket & Gear Repair",
+      "videoId": "iYfRI1mM1Yo",
+      "title": "🔥 Caterpillar Hydraulic Jack Cracked & Leaking Oil! Complete $1000 Rebuild by Pakistani Mechanics",
       "category": "restoration",
-      "viewCount": 1385294
+      "viewCount": 524758
+    },
+    {
+      "videoId": "vBS6z9z-7hw",
+      "title": "Harness Engineering Practical Demo | Make AI Agents Reliable",
+      "category": "inventions",
+      "viewCount": 96752
     }
   ]
 }
