@@ -10124,5 +10124,59 @@ export const importedVideos = [
       "Verify designs against reliable technical guidance before building or operating a similar device."
     ],
     "editorialMode": "metadata-assisted"
+  },
+  {
+    "id": "2vOUevIy2cg",
+    "slug": "a-genius-girl-revives-a-burnt-out-crusher-motor-from-scratch-restoration",
+    "category": "restoration",
+    "title": "A Genius Girl Revives A Burnt-Out Crusher Motor From Scratch | Restoration Process Guide",
+    "sourceTitle": "A Genius Girl Revives A Burnt-Out Crusher Motor From Scratch #repair #restoration",
+    "channel": "Linguoer—Female mechanic",
+    "publishedAt": "2026-12-19T08:00:23Z",
+    "viewsLabel": "52,823 views at review",
+    "summary": "This viewing guide accompanies \"A Genius Girl Revives A Burnt-Out Crusher Motor From Scratch\" by Linguoer—Female mechanic. It focuses on how to assess the starting condition, follow the repair choices, and separate a cosmetic finish from a result that restores useful function.",
+    "takeaways": [
+      "Identify the damage, wear, corrosion, or missing parts visible at the start of A Genius Girl Revives A Burnt-Out Crusher Motor From Scratch.",
+      "Watch how components are documented, separated, cleaned, and evaluated before replacement or refinishing.",
+      "Compare surface preparation and mechanical repair; a polished finish does not always prove the object works.",
+      "Use the final test, fit, movement, or operating check to judge the result."
+    ],
+    "timestamps": [],
+    "timestampsVerified": false,
+    "keyword": "workshop equipment repair",
+    "topicType": "Restoration",
+    "difficulty": "Intermediate",
+    "safetyNotes": [
+      "Restoration videos can involve solvents, rust removal, electricity, sharp edges, heat, and pressurized parts.",
+      "Treat the video as a demonstration, not a complete safety procedure; use appropriate training and protective equipment."
+    ],
+    "editorialMode": "metadata-assisted"
+  },
+  {
+    "id": "zlo5heei9is",
+    "slug": "disassembly-continues-restoration-process-guide",
+    "category": "restoration",
+    "title": "Disassembly continues! | Restoration Process Guide",
+    "sourceTitle": "Disassembly continues! #repair #rebuild #disassembly #trucker #satisfying",
+    "channel": "BlevinsDiesel",
+    "publishedAt": "2026-12-17T19:05:45Z",
+    "viewsLabel": "50,348 views at review",
+    "summary": "This viewing guide accompanies \"Disassembly continues!\" by BlevinsDiesel. It focuses on how to assess the starting condition, follow the repair choices, and separate a cosmetic finish from a result that restores useful function.",
+    "takeaways": [
+      "Identify the damage, wear, corrosion, or missing parts visible at the start of Disassembly continues!.",
+      "Watch how components are documented, separated, cleaned, and evaluated before replacement or refinishing.",
+      "Compare surface preparation and mechanical repair; a polished finish does not always prove the object works.",
+      "Use the final test, fit, movement, or operating check to judge the result."
+    ],
+    "timestamps": [],
+    "timestampsVerified": false,
+    "keyword": "workshop equipment repair",
+    "topicType": "Restoration",
+    "difficulty": "Intermediate",
+    "safetyNotes": [
+      "Restoration videos can involve solvents, rust removal, electricity, sharp edges, heat, and pressurized parts.",
+      "Treat the video as a demonstration, not a complete safety procedure; use appropriate training and protective equipment."
+    ],
+    "editorialMode": "metadata-assisted"
   }
 ];
