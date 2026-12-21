@@ -1,12 +1,18 @@
 {
-  "added": 1,
-  "totalReviewed": 378,
+  "added": 2,
+  "totalReviewed": 380,
   "addedVideos": [
     {
-      "videoId": "rmEedTYcLwo",
-      "title": "Bus Front Axle Snapped in Half! | Complete Heavy Duty Axle Repair | ncredible Mechanical Repair",
-      "category": "restoration",
-      "viewCount": 56766
+      "videoId": "rTXdjy5Zpx8",
+      "title": "How Buldak Ramen Is REALLY Made In Factory — The World’s Spiciest Noodles",
+      "category": "inventions",
+      "viewCount": 790573
+    },
+    {
+      "videoId": "pQGhi36hYMQ",
+      "title": "How Car Engines Work | A 3D Mechanical Exploration",
+      "category": "inventions",
+      "viewCount": 398027
     }
   ]
 }

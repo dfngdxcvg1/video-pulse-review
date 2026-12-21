@@ -10205,5 +10205,59 @@ export const importedVideos = [
       "Treat the video as a demonstration, not a complete safety procedure; use appropriate training and protective equipment."
     ],
     "editorialMode": "metadata-assisted"
+  },
+  {
+    "id": "rTXdjy5Zpx8",
+    "slug": "how-buldak-ramen-is-really-made-in-factory-the-world-s-spiciest-factory-",
+    "category": "inventions",
+    "title": "How Buldak Ramen Is REALLY Made In Factory — The World’s Spiciest... | Factory Process Guide",
+    "sourceTitle": "How Buldak Ramen Is REALLY Made In Factory — The World’s Spiciest Noodles",
+    "channel": "Maketopia",
+    "publishedAt": "2025-10-11T02:09:22Z",
+    "viewsLabel": "790,573 views at review",
+    "summary": "This guide accompanies \"How Buldak Ramen Is REALLY Made In Factory — The World’s Spiciest Noodles\" by Maketopia and helps viewers follow the production sequence. Look for the change from raw material to formed parts, the role of repeatable machinery, and the checks used before a finished product leaves the line.",
+    "takeaways": [
+      "Track the material or components entering the process shown in How Buldak Ramen Is REALLY Made In Factory — The World’s Spiciest Noodles.",
+      "Notice which steps shape, join, heat, coat, fill, or package the product.",
+      "Look for fixtures, sensors, gauges, or human checks that keep repeated work consistent.",
+      "Compare production speed with the points where quality control slows the line down."
+    ],
+    "timestamps": [],
+    "timestampsVerified": false,
+    "keyword": "how products are made factory",
+    "topicType": "Manufacturing",
+    "difficulty": "Industrial process",
+    "safetyNotes": [
+      "Industrial equipment relies on guards, lockout procedures, ventilation, and trained operators that may not be visible on camera.",
+      "Do not reproduce factory operations without the equipment documentation and workplace controls required for the process."
+    ],
+    "editorialMode": "metadata-assisted"
+  },
+  {
+    "id": "pQGhi36hYMQ",
+    "slug": "how-car-engines-work-a-3d-mechanical-exploration-engineering-breakdown",
+    "category": "inventions",
+    "title": "How Car Engines Work | A 3D Mechanical Exploration | Engineering Breakdown",
+    "sourceTitle": "How Car Engines Work | A 3D Mechanical Exploration",
+    "channel": "The Engineers Post",
+    "publishedAt": "2026-11-18T12:32:17Z",
+    "viewsLabel": "398,027 views at review",
+    "summary": "This viewing guide accompanies \"How Car Engines Work | A 3D Mechanical Exploration\" by The Engineers Post. It frames the video around the problem being solved, the mechanism or build choice involved, and the evidence that shows whether the idea works outside the initial demonstration.",
+    "takeaways": [
+      "Define the practical problem or constraint behind How Car Engines Work | A 3D Mechanical Exploration before judging the finished build.",
+      "Identify the mechanism, material choice, or geometry that does most of the work.",
+      "Watch for iteration: failed attempts and design changes often explain more than the final reveal.",
+      "Judge the result by testing, repeatability, and tradeoffs rather than appearance alone."
+    ],
+    "timestamps": [],
+    "timestampsVerified": false,
+    "keyword": "mechanical engineering explained",
+    "topicType": "Engineering",
+    "difficulty": "Advanced",
+    "safetyNotes": [
+      "Engineering demonstrations may omit calculations, load limits, guarding, electrical protection, or long-term testing.",
+      "Verify designs against reliable technical guidance before building or operating a similar device."
+    ],
+    "editorialMode": "metadata-assisted"
   }
 ];
