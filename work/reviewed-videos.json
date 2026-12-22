@@ -11284,5 +11284,36 @@
       "Do not reproduce factory operations without the equipment documentation and workplace controls required for the process."
     ],
     "editorialMode": "metadata-assisted"
+  },
+  {
+    "reviewStatus": "approved",
+    "category": "inventions",
+    "query": "factory manufacturing process",
+    "videoId": "JLsjQkRZHfU",
+    "sourceTitle": "Amazing Rickshaw Muffler Manufacturing Process in Factory",
+    "channel": "Real Mechanics",
+    "publishedAt": "2026-12-19T12:25:50Z",
+    "viewCount": 237424,
+    "likeCount": 2702,
+    "duration": "PT2M54S",
+    "keyword": "factory manufacturing process",
+    "proposedTitle": "Amazing Rickshaw Muffler Manufacturing Process in Factory | Factory Process Guide",
+    "summary": "This guide accompanies \"Amazing Rickshaw Muffler Manufacturing Process in Factory\" by Real Mechanics and helps viewers follow the production sequence. Look for the change from raw material to formed parts, the role of repeatable machinery, and the checks used before a finished product leaves the line.",
+    "takeaways": [
+      "Track the material or components entering the process shown in Amazing Rickshaw Muffler Manufacturing Process in Factory.",
+      "Notice which steps shape, join, heat, coat, fill, or package the product.",
+      "Look for fixtures, sensors, gauges, or human checks that keep repeated work consistent.",
+      "Compare production speed with the points where quality control slows the line down."
+    ],
+    "timestamps": [],
+    "durationSeconds": 174,
+    "timestampsVerified": false,
+    "topicType": "Manufacturing",
+    "difficulty": "Industrial process",
+    "safetyNotes": [
+      "Industrial equipment relies on guards, lockout procedures, ventilation, and trained operators that may not be visible on camera.",
+      "Do not reproduce factory operations without the equipment documentation and workplace controls required for the process."
+    ],
+    "editorialMode": "metadata-assisted"
   }
 ]
