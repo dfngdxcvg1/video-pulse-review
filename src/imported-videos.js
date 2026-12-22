@@ -10259,5 +10259,59 @@ export const importedVideos = [
       "Verify designs against reliable technical guidance before building or operating a similar device."
     ],
     "editorialMode": "metadata-assisted"
+  },
+  {
+    "id": "t_4x0H5k9dw",
+    "slug": "how-thousands-of-pressure-cookers-are-made-daily-factory-mass-factory-pr",
+    "category": "inventions",
+    "title": "How Thousands of Pressure Cookers Are Made Daily | Factory Mass... | Factory Process Guide",
+    "sourceTitle": "How Thousands of Pressure Cookers Are Made Daily  😲 | Factory Mass Production",
+    "channel": "Top Works",
+    "publishedAt": "2026-09-06T12:45:33Z",
+    "viewsLabel": "6,309,567 views at review",
+    "summary": "This guide accompanies \"How Thousands of Pressure Cookers Are Made Daily | Factory Mass Production\" by Top Works and helps viewers follow the production sequence. Look for the change from raw material to formed parts, the role of repeatable machinery, and the checks used before a finished product leaves the line.",
+    "takeaways": [
+      "Track the material or components entering the process shown in How Thousands of Pressure Cookers Are Made Daily | Factory Mass Production.",
+      "Notice which steps shape, join, heat, coat, fill, or package the product.",
+      "Look for fixtures, sensors, gauges, or human checks that keep repeated work consistent.",
+      "Compare production speed with the points where quality control slows the line down."
+    ],
+    "timestamps": [],
+    "timestampsVerified": false,
+    "keyword": "factory manufacturing process",
+    "topicType": "Manufacturing",
+    "difficulty": "Industrial process",
+    "safetyNotes": [
+      "Industrial equipment relies on guards, lockout procedures, ventilation, and trained operators that may not be visible on camera.",
+      "Do not reproduce factory operations without the equipment documentation and workplace controls required for the process."
+    ],
+    "editorialMode": "metadata-assisted"
+  },
+  {
+    "id": "xKUeS0jhETI",
+    "slug": "maggi-factory-maggi-factory-manufacturing-factory-process-guide",
+    "category": "inventions",
+    "title": "Maggi कैसे बनती है? Factory का कड़वा सच | Maggi Factory Manufacturing... | Factory Process Guide",
+    "sourceTitle": "Maggi कैसे बनती है? Factory का कड़वा सच 😳 | Maggi Factory Manufacturing Process",
+    "channel": "Facts With Deepak",
+    "publishedAt": "2026-05-01T00:30:58Z",
+    "viewsLabel": "2,336,812 views at review",
+    "summary": "This guide accompanies \"Maggi कैसे बनती है? Factory का कड़वा सच | Maggi Factory Manufacturing Process\" by Facts With Deepak and helps viewers follow the production sequence. Look for the change from raw material to formed parts, the role of repeatable machinery, and the checks used before a finished product leaves the line.",
+    "takeaways": [
+      "Track the material or components entering the process shown in Maggi कैसे बनती है? Factory का कड़वा सच | Maggi Factory Manufacturing Process.",
+      "Notice which steps shape, join, heat, coat, fill, or package the product.",
+      "Look for fixtures, sensors, gauges, or human checks that keep repeated work consistent.",
+      "Compare production speed with the points where quality control slows the line down."
+    ],
+    "timestamps": [],
+    "timestampsVerified": false,
+    "keyword": "factory manufacturing process",
+    "topicType": "Manufacturing",
+    "difficulty": "Industrial process",
+    "safetyNotes": [
+      "Industrial equipment relies on guards, lockout procedures, ventilation, and trained operators that may not be visible on camera.",
+      "Do not reproduce factory operations without the equipment documentation and workplace controls required for the process."
+    ],
+    "editorialMode": "metadata-assisted"
   }
 ];
