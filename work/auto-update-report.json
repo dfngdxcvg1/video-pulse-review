@@ -1,12 +1,18 @@
 {
-  "added": 1,
-  "totalReviewed": 383,
+  "added": 2,
+  "totalReviewed": 385,
   "addedVideos": [
     {
-      "videoId": "JLsjQkRZHfU",
-      "title": "Amazing Rickshaw Muffler Manufacturing Process in Factory",
+      "videoId": "Q2LsmiEp4pE",
+      "title": "Heavy Equipment Repair! Amazing Gear Restoration! Rebuilding a Bulldozer Gear from Iron Plate",
+      "category": "restoration",
+      "viewCount": 120786
+    },
+    {
+      "videoId": "lmiAPjw28Dg",
+      "title": "How Suitcases Are Made in a Factory | Amazing Luggage Manufacturing Process",
       "category": "inventions",
-      "viewCount": 237424
+      "viewCount": 62571
     }
   ]
 }
