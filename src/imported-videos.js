@@ -10394,5 +10394,32 @@ export const importedVideos = [
       "Do not reproduce factory operations without the equipment documentation and workplace controls required for the process."
     ],
     "editorialMode": "metadata-assisted"
+  },
+  {
+    "id": "-rjkUs19qIk",
+    "slug": "restoration-of-rusty-bushcraft-knife-mystery-initials-restoration-proces",
+    "category": "restoration",
+    "title": "Restoration of Rusty Bushcraft Knife — Mystery Initials | Restoration Process Guide",
+    "sourceTitle": "Restoration of Rusty Bushcraft Knife — Mystery Initials",
+    "channel": "Screws And Tools",
+    "publishedAt": "2026-12-21T16:43:41Z",
+    "viewsLabel": "59,802 views at review",
+    "summary": "This viewing guide accompanies \"Restoration of Rusty Bushcraft Knife — Mystery Initials\" by Screws And Tools. It focuses on how to assess the starting condition, follow the repair choices, and separate a cosmetic finish from a result that restores useful function.",
+    "takeaways": [
+      "Identify the damage, wear, corrosion, or missing parts visible at the start of Restoration of Rusty Bushcraft Knife — Mystery Initials.",
+      "Watch how components are documented, separated, cleaned, and evaluated before replacement or refinishing.",
+      "Compare surface preparation and mechanical repair; a polished finish does not always prove the object works.",
+      "Use the final test, fit, movement, or operating check to judge the result."
+    ],
+    "timestamps": [],
+    "timestampsVerified": false,
+    "keyword": "antique tool restoration",
+    "topicType": "Restoration",
+    "difficulty": "Intermediate",
+    "safetyNotes": [
+      "Restoration videos can involve solvents, rust removal, electricity, sharp edges, heat, and pressurized parts.",
+      "Treat the video as a demonstration, not a complete safety procedure; use appropriate training and protective equipment."
+    ],
+    "editorialMode": "metadata-assisted"
   }
 ];
