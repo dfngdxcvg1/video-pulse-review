@@ -10421,5 +10421,32 @@ export const importedVideos = [
       "Treat the video as a demonstration, not a complete safety procedure; use appropriate training and protective equipment."
     ],
     "editorialMode": "metadata-assisted"
+  },
+  {
+    "id": "WvBJUBBkuI0",
+    "slug": "wrecked-cat-d8h-track-roller-restored-like-new-full-process-restoration-",
+    "category": "restoration",
+    "title": "Wrecked CAT D8H Track Roller Restored Like New [Full Process] | Restoration Process Guide",
+    "sourceTitle": "Wrecked CAT D8H Track Roller Restored Like New [Full Process] 🚜",
+    "channel": "Workshop Things",
+    "publishedAt": "2026-12-23T05:01:35Z",
+    "viewsLabel": "180,971 views at review",
+    "summary": "This viewing guide accompanies \"Wrecked CAT D8H Track Roller Restored Like New [Full Process]\" by Workshop Things. It focuses on how to assess the starting condition, follow the repair choices, and separate a cosmetic finish from a result that restores useful function.",
+    "takeaways": [
+      "Identify the damage, wear, corrosion, or missing parts visible at the start of Wrecked CAT D8H Track Roller Restored Like New [Full Process].",
+      "Watch how components are documented, separated, cleaned, and evaluated before replacement or refinishing.",
+      "Compare surface preparation and mechanical repair; a polished finish does not always prove the object works.",
+      "Use the final test, fit, movement, or operating check to judge the result."
+    ],
+    "timestamps": [],
+    "timestampsVerified": false,
+    "keyword": "workshop equipment repair",
+    "topicType": "Restoration",
+    "difficulty": "Intermediate",
+    "safetyNotes": [
+      "Restoration videos can involve solvents, rust removal, electricity, sharp edges, heat, and pressurized parts.",
+      "Treat the video as a demonstration, not a complete safety procedure; use appropriate training and protective equipment."
+    ],
+    "editorialMode": "metadata-assisted"
   }
 ];
