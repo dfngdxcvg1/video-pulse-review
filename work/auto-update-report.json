@@ -1,12 +1,18 @@
 {
-  "added": 1,
-  "totalReviewed": 389,
+  "added": 2,
+  "totalReviewed": 391,
   "addedVideos": [
     {
-      "videoId": "v2lJh9Yljmg",
-      "title": "Bearings EVERY Mechanical Engineer Should Know",
+      "videoId": "ElFCQMnUUJU",
+      "title": "Restoration of a Mysterious Vintage Gadget – An Extraordinary Multi-Tool!",
+      "category": "restoration",
+      "viewCount": 51084
+    },
+    {
+      "videoId": "LQplkvkIpZE",
+      "title": "Amazing Paint Manufacturing Process | Inside a Pakistani Factory",
       "category": "inventions",
-      "viewCount": 50085
+      "viewCount": 151001
     }
   ]
 }
